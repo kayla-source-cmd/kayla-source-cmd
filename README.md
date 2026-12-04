@@ -26,7 +26,7 @@ Tools: Git, GitHub, VS Code
 
 Interests: AI Engineering, Automation, Backend Development, Web Development.
 
-# Current Focus/ Learning Journey
+### 🌱 Current Focus & Learning Journey
 Building stronger programming foundations, developing practical applications, and gradually expanding into AI and software engineering.
 I'm continuously improving through hands-on projects, coding challenges, experimentation, and consistent practice.
 
