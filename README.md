@@ -18,13 +18,15 @@ I'm a developer passionate about building practical solutions, exploring emergin
 
 🎯 Working towards becoming a well-rounded software and AI engineer.
 
-🛠️ Technologies & Tools
+### 🛠️ Technologies & Tools
 
-Languages: Python, Go, HTML
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,go,html,git,github,vscode" />
+</p>
 
-Tools: Git, GitHub, VS Code
-
-Interests: AI Engineering, Automation, Backend Development, Web Development.
+- **Languages:** Python, Go, HTML
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** AI Engineering, Automation, Backend Development, Web Development.
 
 ### 🌱 Current Focus & Learning Journey
 Building stronger programming foundations, developing practical applications, and gradually expanding into AI and software engineering.
