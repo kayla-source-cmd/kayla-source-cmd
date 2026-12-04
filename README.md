@@ -28,15 +28,6 @@ I'm a developer passionate about building practical solutions, exploring emergin
 - **Tools:** Git, GitHub, VS Code
 - **Interests:** AI Engineering, Automation, Backend Development, Web Development.
 
-- ---
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kayla-source-cmd&show_icons=true&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kayla-source-cmd&layout=compact&theme=transparent" height="165" />
-</p>
-
 ### 🌱 Current Focus & Learning Journey
 Building stronger programming foundations, developing practical applications, and gradually expanding into AI and software engineering.
 I'm continuously improving through hands-on projects, coding challenges, experimentation, and consistent practice.
