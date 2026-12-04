@@ -4,7 +4,7 @@ Python Developer | Aspiring AI Engineer | Exploring Go & Web Development
 
 I'm a developer passionate about building practical solutions, exploring emerging technologies, and continuously expanding my programming skills.
 
-👩‍💻 About Me
+# About Me
 
 🐍 Building projects with Python.
 
